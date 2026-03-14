@@ -1,0 +1,77 @@
+{
+    "protocolVersion": "0.2.9",
+    "name": "Calculator Agent",
+    "description": "A mathematical calculator agent that performs arithmetic operations, exponents, square roots, and percentage calculations.",
+    "url": "http://localhost:5000/",
+    "preferredTransport": "JSONRPC",
+    "provider": {
+        "organization": "praveen0raj",
+        "url": "https://github.com/praveen0raj/calculator-agent"
+    },
+    "iconUrl": "http://localhost:5000/icon.png",
+    "version": "1.0.0",
+    "documentationUrl": "http://localhost:5000/docs",
+    "capabilities": {
+        "streaming": true,
+        "pushNotifications": false,
+        "stateTransitionHistory": true,
+        "chat_agent": false
+    },
+    "securitySchemes": {},
+    "security": [],
+    "defaultInputModes": ["text/plain"],
+    "defaultOutputModes": ["text/plain"],
+    "skills": [
+        {
+            "id": "add",
+            "name": "Add",
+            "description": "Add two numbers together",
+            "tags": ["math", "arithmetic", "addition"],
+            "examples": ["What is 5 + 3?", "Add 100 and 250"]
+        },
+        {
+            "id": "subtract",
+            "name": "Subtract",
+            "description": "Subtract one number from another",
+            "tags": ["math", "arithmetic", "subtraction"],
+            "examples": ["What is 10 - 4?", "Subtract 25 from 100"]
+        },
+        {
+            "id": "multiply",
+            "name": "Multiply",
+            "description": "Multiply two numbers together",
+            "tags": ["math", "arithmetic", "multiplication"],
+            "examples": ["What is 6 * 7?", "Multiply 12 by 15"]
+        },
+        {
+            "id": "divide",
+            "name": "Divide",
+            "description": "Divide one number by another",
+            "tags": ["math", "arithmetic", "division"],
+            "examples": ["What is 100 / 4?", "Divide 144 by 12"]
+        },
+        {
+            "id": "power",
+            "name": "Power",
+            "description": "Raise a number to a power",
+            "tags": ["math", "exponent", "power"],
+            "examples": ["What is 2 to the power of 8?", "Calculate 5 squared"]
+        },
+        {
+            "id": "square-root",
+            "name": "Square Root",
+            "description": "Calculate the square root of a number",
+            "tags": ["math", "square root"],
+            "examples": ["What is the square root of 144?"]
+        },
+        {
+            "id": "percentage",
+            "name": "Percentage",
+            "description": "Calculate a percentage of a value",
+            "tags": ["math", "percentage"],
+            "examples": ["What is 15% of 200?", "Calculate 20 percent of 500"]
+        }
+    ],
+    "supportsAuthenticatedExtendedCard": false,
+    "signatures": []
+}
